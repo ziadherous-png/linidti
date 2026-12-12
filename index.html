@@ -5,10 +5,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ليندتي ♡</title>
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
 
 *{box-sizing:border-box}
+
 body{
 margin:0;
 background:radial-gradient(ellipse at top,#392544,#141218 55%,#08080b);
@@ -17,11 +19,28 @@ font-family:Cairo,sans-serif;
 text-align:center;
 line-height:2;
 }
-main{width:90%;max-width:850px;margin:auto;padding:55px 0}
-h1{font-size:65px;color:#edcef9;text-shadow:0 0 25px #bd79dc}
+
+main{
+width:90%;
+max-width:850px;
+margin:auto;
+padding:55px 0;
+}
+
+h1{
+font-size:clamp(42px,10vw,65px);
+color:#edcef9;
+text-shadow:0 0 25px #bd79dc;
+}
+
 h2{color:#e4c0f5}
 p{color:#d6cbdc}
-.heart{font-size:40px;color:#d69ce9}
+
+.heart{
+font-size:40px;
+color:#d69ce9;
+}
+
 .card{
 background:#ffffff0c;
 border:1px solid #ffffff20;
@@ -30,28 +49,55 @@ padding:25px;
 margin:25px 0;
 box-shadow:0 10px 35px #0005;
 }
-.date{font-size:26px;color:#e4c0f5;font-weight:bold}
+
+.date{
+font-size:26px;
+color:#e4c0f5;
+font-weight:bold;
+}
+
 .gallery{
 display:grid;
 grid-template-columns:repeat(2,1fr);
 gap:12px;
 }
-.photo{
-height:150px;
-border:1px dashed #b38ac4;
+
+.gallery img{
+width:100%;
+height:190px;
+object-fit:cover;
 border-radius:18px;
-display:grid;
-place-items:center;
-background:#30243a;
-color:#e8d4f1;
+border:1px solid #ffffff25;
 }
-iframe{width:100%;max-width:560px;height:315px;border:0;border-radius:15px}
-footer{color:#bdaac8;margin-top:40px}
+
+iframe{
+width:100%;
+max-width:560px;
+height:315px;
+border:0;
+border-radius:15px;
+}
+
+video{
+width:100%;
+max-width:650px;
+border-radius:15px;
+background:#000;
+}
+
+footer{
+color:#bdaac8;
+margin-top:40px;
+}
+
 @media(min-width:650px){
-.gallery{grid-template-columns:repeat(4,1fr)}
+.gallery{
+grid-template-columns:repeat(4,1fr);
+}
 }
 </style>
 </head>
+
 <body>
 <main>
 
@@ -60,9 +106,12 @@ footer{color:#bdaac8;margin-top:40px}
 <p>إلى أجمل صدفة وأحنّ حكاية في حياتي...</p>
 
 <section class="card">
-<h2>من يوم ما بدأت حكايتنا</h2>
+<h2>من يوم ما بدأ حبنا المستحيل</h2>
 <div class="date">10 نوفمبر 2026</div>
-<p>يوم له مكان مختلف في قلبي، ومنه بدأت حكاية أتمنى تفضل مكملة بينا.</p>
+<p>
+يوم له مكان مختلف في قلبي،
+ومنه بدأت حكاية أتمنى تفضل مكملة بينا.
+</p>
 </section>
 
 <section class="card">
@@ -77,30 +126,47 @@ footer{color:#bdaac8;margin-top:40px}
 </section>
 
 <section class="card">
-<h2>أغنيتنا</h2>
+<h2>بفديكي</h2>
 <p>شغّليها وافتكريني ♡</p>
+
 <iframe
 src="https://www.youtube-nocookie.com/embed/QlrtjDm1nrU"
+title="بفديكي"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
 allowfullscreen>
 </iframe>
 </section>
 
 <section class="card">
-<h2>لحظاتنا</h2>
-<p>مساحة لصورنا اللي بحبها</p>
+<h2>ملامحك اللي مستحيل أنساها</h2>
+
 <div class="gallery">
-<div class="photo">صورتنا 1 ♡</div>
-<div class="photo">صورتنا 2 ♡</div>
-<div class="photo">صورتنا 3 ♡</div>
-<div class="photo">صورتنا 4 ♡</div>
-<div class="photo">صورتنا 5 ♡</div>
-<div class="photo">صورتنا 6 ♡</div>
-<div class="photo">صورتنا 7 ♡</div>
-<div class="photo">صورتنا 8 ♡</div>
+
+<img src="5e3eea27-af35-4c82-be61-dffb69b76c0e.jpeg" alt="صورتنا">
+<img src="1801084a-7dd0-4cec-a46c-dacf6d1ab185.jpeg" alt="صورتنا">
+<img src="IMG_6480.jpeg" alt="صورتنا">
+<img src="IMG_6479.jpeg" alt="صورتنا">
+<img src="2d8dbefe-3769-4549-948a-108eb972b42a.jpeg" alt="صورتنا">
+<img src="IMG_6455.jpeg" alt="صورتنا">
+<img src="IMG_6458.jpeg" alt="صورتنا">
+<img src="d6eb6e63-4d5b-4a04-887e-d750f9897d33.jpeg" alt="صورتنا">
+
 </div>
 </section>
 
-<footer>اتعملت بحب، مخصوص ليكي ♡</footer>
+<section class="card">
+<h2>لحظة عايز أفضل فاكرها</h2>
+
+<video controls playsinline preload="metadata">
+<source src="4def672c7807435bb1b1c39e0a00a6a9.mov" type="video/quicktime">
+المتصفح لا يدعم تشغيل الفيديو.
+</video>
+
+</section>
+
+<footer>
+اتعملت بحب، مخصوص ليكي ♡
+</footer>
 
 </main>
 </body>
